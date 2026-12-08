@@ -1,0 +1,26 @@
+name: MediTrack 
+
+on:
+ push : 
+  branches:  [ main ]
+ pull_request:
+   branches: [ main ]
+
+jobs:
+ build:
+  runs-on : ubuntu-latest
+  steps:
+   - name: check out code
+     uses: actions/checkout@v4
+
+   - name: list project files
+     run: ls -la 
+
+   - name: check required files
+     run: |
+      test -f README.md || { echo "README.md file is missing"; exit 1; }
+      test -f app.py || {echo "app.py file is missing"; exit 1; }
+
+   - name: Build Message
+     run: echo "Build is passed"
+      
