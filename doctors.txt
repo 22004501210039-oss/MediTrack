@@ -1,0 +1,3 @@
+Dr.Harish Patel = 9:30 to 1:00
+Dr.Vivan Shah = 1:00 to 2:00
+Dr.Kian Shah = 2:00 to 3:00
